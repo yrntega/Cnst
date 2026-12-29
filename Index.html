@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CNST. | Created Not Standard</title>
+
+<meta name="description"
+content="CNST. Independent streetwear. Created Not Standard.">
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap"
+rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:75px;
+}
+
+body{
+font-family:Inter,Arial,sans-serif;
+background:white;
+color:#111;
+}
+
+button,select{
+font:inherit;
+cursor:pointer;
+}
+
+button{
+border:none;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+img{
+display:block;
+width:100%;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement{
+background:black;
+color:white;
+text-align:center;
+padding:11px;
+font-size:10px;
+font-weight:600;
+letter-spacing:2px;
+}
+
+/* NAVIGATION */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:17px 5%;
+background:white;
+position:sticky;
+top:0;
+z-index:10;
+border-bottom:1px solid #eee;
+}
+
+.logo{
+font-family:Anton,Impact,sans-serif;
+font-size:35px;
+letter-spacing:-1px;
+}
+
+nav{
+display:flex;
+align-items:center;
+gap:25px;
+}
+
+nav a,nav button{
+font-size:12px;
+font-weight:800;
+background:none;
+color:black;
+}
+
+nav a:hover{
+opacity:0.5;
+}
+
+/* HERO */
+
+.hero{
+height:85vh;
+height:85svh;
+min-height:480px;
+background:
+linear-gradient(
+rgba(0,0,0,0.25),
+rgba(0,0,0,0.55)
+),
+url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=85');
+background-size:cover;
+background-position:center;
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-family:Anton,Impact,sans-serif;
+font-size:clamp(100px,19vw,240px);
+line-height:1;
+letter-spacing:-3px;
+}
+
+.hero p{
+font-size:12px;
+letter-spacing:5px;
+font-weight:600;
+margin:22px 0 35px;
+}
+
+.shop-button{
+background:white;
+color:black;
+padding:17px 42px;
+font-weight:800;
+font-size:13px;
+letter-spacing:2px;
+transition:0.3s;
+}
+
+.shop-button:hover{
+background:black;
+color:white;
+}
+
+/* BRAND STRIP */
+
+.strip{
+background:black;
+color:white;
+padding:18px 10px;
+text-align:center;
+font-weight:700;
+font-size:11px;
+letter-spacing:3px;
+}
+
+/* PRODUCT SECTION */
+
+.shop{
+max-width:1400px;
+margin:auto;
+padding:65px 5%;
+}
+
+.heading{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-bottom:30px;
+}
+
+.heading h2{
+font-family:Anton,Impact,sans-serif;
+font-size:42px;
+font-weight:400;
+}
+
+.heading span{
+font-size:11px;
+font-weight:600;
+color:#777;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:22px;
+}
+
+.product{
+min-width:0;
+}
+
+.photo{
+position:relative;
+overflow:hidden;
+background:#eee;
+}
+
+.photo img{
+aspect-ratio:3/4;
+object-fit:cover;
+transition:transform 0.5s;
+}
+
+.product:hover img{
+transform:scale(1.05);
+}
+
+.tag{
+position:absolute;
+top:10px;
+left:10px;
+background:black;
+color:white;
+font-size:10px;
+font-weight:700;
+padding:7px 10px;
+}
+
+.product h3{
+font-size:14px;
+margin-top:15px;
+font-weight:800;
+}
+
+.price{
+margin:9px 0;
+font-size:14px;
+color:#444;
+}
+
+.product select{
+width:100%;
+padding:11px;
+background:white;
+border:1px solid #ddd;
+border-radius:0;
+font-size:16px;
+color:black;
+margin-bottom:9px;
+}
+
+.add{
+background:black;
+color:white;
+padding:15px 5px;
+width:100%;
+font-weight:700;
+font-size:12px;
+letter-spacing:1px;
+transition:0.3s;
+}
+
+.add:hover{
+background:#444;
+}
+
+/* ABOUT */
+
+.about{
+background:#f2f2f2;
+padding:90px 8%;
+text-align:center;
+}
+
+.about h2{
+font-family:Anton,Impact,sans-serif;
+font-size:clamp(45px,8vw,95px);
+font-weight:400;
+line-height:1.1;
+}
+
+.about p{
+max-width:550px;
+margin:25px auto;
+font-size:15px;
+line-height:1.9;
+color:#555;
+}
+
+.about a{
+display:inline-block;
+margin-top:10px;
+border-bottom:2px solid black;
+padding-bottom:5px;
+font-size:13px;
+font-weight:800;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:50px 5%;
+text-align:center;
+}
+
+footer h2{
+font-family:Anton,Impact,sans-serif;
+font-size:75px;
+font-weight:400;
+}
+
+footer p{
+font-size:11px;
+letter-spacing:2px;
+color:#aaa;
+}
+
+.links{
+display:flex;
+justify-content:center;
+gap:25px;
+margin:30px 0;
+font-size:12px;
+font-weight:700;
+}
+
+.links a:hover{
+color:#aaa;
+}
+
+/* SHOPPING BAG */
+
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,0.55);
+z-index:20;
+display:none;
+}
+
+.overlay.show{
+display:block;
+}
+
+.cart{
+position:fixed;
+top:0;
+right:0;
+width:420px;
+max-width:100%;
+height:100%;
+height:100dvh;
+background:white;
+z-index:30;
+transform:translateX(100%);
+transition:transform 0.3s;
+display:flex;
+flex-direction:column;
+padding:24px;
+visibility:hidden;
+}
+
+.cart.open{
+transform:translateX(0);
+visibility:visible;
+}
+
+.cart-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding-bottom:20px;
+border-bottom:1px solid #ddd;
+}
+
+.cart-header h2{
+font-size:22px;
+font-weight:900;
+}
+
+.close{
+background:none;
+font-size:30px;
+color:black;
+}
+
+#cartItems{
+flex:1;
+overflow-y:auto;
+}
+
+.cart-item{
+padding:18px 0;
+border-bottom:1px solid #eee;
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.cart-item img{
+width:75px;
+height:95px;
+object-fit:cover;
+}
+
+.cart-details{
+flex:1;
+}
+
+.cart-details h4{
+font-size:13px;
+
+font-weight:800;
+margin-bottom:6px;
+}
+
+.cart-details p{
+font-size:13px;
+margin:5px 0;
+color:#555;
+}
+
+.remove{
+background:none;
+color:#888;
+font-size:12px;
+text-decoration:underline;
+margin-top:5px;
+}
+
+.empty{
+text-align:center;
+padding:60px 10px;
+color:#888;
+font-size:14px;
+}
+
+.cart-bottom{
+border-top:1px solid #ddd;
+padding-top:20px;
+padding-bottom:env(safe-area-inset-bottom);
+}
+
+.total{
+display:flex;
+justify-content:space-between;
+font-weight:800;
+margin-bottom:18px;
+font-size:18px;
+}
+
+.checkout{
+width:100%;
+padding:18px;
+background:black;
+color:white;
+font-size:13px;
+font-weight:800;
+letter-spacing:1px;
+}
+
+.checkout:disabled{
+background:#aaa;
+cursor:not-allowed;
+}
+
+.cart-note{
+font-size:11px;
+color:#777;
+text-align:center;
+margin-top:12px;
+}
+
+/* NOTIFICATION */
+
+.toast{
+position:fixed;
+bottom:25px;
+left:50%;
+transform:translateX(-50%) translateY(100px);
+background:black;
+color:white;
+padding:16px 25px;
+font-size:13px;
+font-weight:600;
+z-index:50;
+opacity:0;
+transition:0.3s;
+white-space:nowrap;
+pointer-events:none;
+}
+
+.toast.active{
+transform:translateX(-50%) translateY(0);
+opacity:1;
+}
+
+/* MOBILE DESIGN */
+
+@media(max-width:850px){
+
+.products{
+grid-template-columns:repeat(2,1fr);
+gap:30px 12px;
+}
+
+.hero{
+height:75vh;
+height:75svh;
+}
+
+.hero h1{
+font-size:clamp(90px,25vw,150px);
+}
+
+.hero p{
+font-size:10px;
+letter-spacing:3px;
+}
+
+.shop{
+padding:45px 4%;
+}
+
+.heading h2{
+font-size:34px;
+}
+
+.product h3{
+font-size:12px;
+}
+
+.price{
+font-size:13px;
+}
+
+.add{
+font-size:11px;
+padding:14px 3px;
+}
+
+.about{
+padding:70px 6%;
+}
+
+nav{
+gap:16px;
+}
+
+nav a,nav button{
+font-size:11px;
+}
+
+.logo{
+font-size:30px;
+}
+
+.strip{
+font-size:9px;
+letter-spacing:2px;
+}
+
+}
+
+@media(max-width:400px){
+
+header{
+padding:15px 4%;
+}
+
+nav{
+gap:13px;
+}
+
+nav a,nav button{
+font-size:10px;
+}
+
+.hero h1{
+font-size:105px;
+}
+
+.announcement{
+font-size:9px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP ANNOUNCEMENT -->
+
+<div class="announcement">
+NEW COLLECTION AVAILABLE NOW
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+
+<a href="#home" class="logo">CNST.</a>
+
+<nav>
+
+<a href="#home">HOME</a>
+
+<a href="#shop">SHOP</a>
+
+<a href="#about">ABOUT</a>
+
+<button onclick="openCart()">
+BAG (<span id="count">0</span>)
+</button>
+
+</nav>
+
+</header>
+
+<!-- HOME PAGE -->
+
+<section class="hero" id="home">
+
+<h1>CNST.</h1>
+
+<p>CREATED NOT STANDARD.</p>
+
+<a href="#shop" class="shop-button">
+SHOP NOW →
+</a>
+
+</section>
+
+<!-- BRAND STRIP -->
+
+<div class="strip">
+CNST. ✦ STREETWEAR ✦ EST. 2026 ✦ CNST.
+</div>
+
+<!-- SHOP -->
+
+<section class="shop" id="shop">
+
+<div class="heading">
+
+<h2>NEW DROPS</h2>
+
+<span>COLLECTION 01</span>
+
+</div>
+
+<div class="products" id="products"></div>
+
+</section>
+
+<!-- ABOUT BRAND -->
+
+<section class="about" id="about">
+
+<h2>CREATED.<br>NOT STANDARD.</h2>
+
+<p>
+CNST is more than clothing. It's a mindset.
+Built for those who refuse to blend in.
+Inspired by street culture, individuality,
+and the freedom to express yourself.
+</p>
+
+<p>
+No rules. No limits. Just CNST.
+</p>
+
+<a href="#shop">EXPLORE THE COLLECTION →</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>CNST.</h2>
+
+<p>WEAR YOUR IDENTITY.</p>
+
+<div class="links">
+
+<a href="https://www.instagram.com/yourusername/"
+target="_blank" rel="noopener">
+INSTAGRAM
+</a>
+
+<a id="whatsappLink"
+href="#"
+target="_blank"
+rel="noopener">
+WHATSAPP
+</a>
+
+<a href="#shop">
+SHOP
+</a>
+
+</div>
+
+<p>
+© <span id="year"></span> CNST.
+ALL RIGHTS RESERVED.
+</p>
+
+</footer>
+
+<!-- SHOPPING BAG -->
+
+<div class="overlay" id="overlay"
+onclick="closeCart()"></div>
+
+<aside class="cart" id="cart"
+aria-label="Shopping bag">
+
+<div class="cart-header">
+
+<h2>YOUR BAG</h2>
+
+<button class="close"
+onclick="closeCart()"
+aria-label="Close shopping bag">
+×
+</button>
+
+</div>
+
+<div id="cartItems"></div>
+
+<div class="cart-bottom">
+
+<div class="total">
+
+<span>SUBTOTAL</span>
+
+<span id="total">₹0</span>
+
+</div>
+
+<button class="checkout"
+id="checkoutButton"
+onclick="checkout()">
+ORDER ON WHATSAPP →
+</button>
+
+<p class="cart-note">
+Delivery charges and payment confirmed on WhatsApp.
+</p>
+
+</div>
+
+</aside>
+
+<!-- NOTIFICATION -->
+
+<div class="toast" id="toast" role="status">
+Added to your bag ✓
+</div>
+
+<script>
+
+/* =========================
+   YOUR WHATSAPP NUMBER
+   ========================= */
+
+const whatsappNumber = "91XXXXXXXXXX";
+
+/* =========================
+   YOUR PRODUCTS
+   ========================= */
+
+const products = [
+
+{
+id:1,
+name:"OVERSIZED TEE",
+price:999,
+tag:"NEW",
+sizes:["S","M","L","XL","XXL"],
+image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+id:2,
+name:"ESSENTIAL HOODIE",
+price:1999,
+tag:"NEW",
+sizes:["S","M","L","XL","XXL"],
+image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+id:3,
+name:"UTILITY CARGO",
+price:1499,
+tag:"DROP 01",
+sizes:["28","30","32","34","36"],
+image:"https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+id:4,
+name:"CNST CAP",
+price:599,
+tag:"NEW",
+sizes:["FREE SIZE"],
+image:"https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=700&q=85"
+}
+
+];
+
+/* SHOPPING BAG STORAGE */
+
+let cart = [];
+
+try{
+
+cart = JSON.parse(
+localStorage.getItem("cnstCart")
+) || [];
+
+if(!Array.isArray(cart)){
+cart = [];
+}
+
+cart = cart.filter(item => {
+
+const product = products.find(
+p => p.id === item?.id
+);
+
+return product &&
+product.sizes.includes(item.size);
+
+});
+
+}catch(error){
+
+cart = [];
+
+}
+
+/* FORMAT INDIAN PRICES */
+
+function money(amount){
+
+return "₹" + amount.toLocaleString("en-IN");
+
+}
+
+/* DISPLAY PRODUCTS */
+
+const productContainer =
+document.getElementById("products");
+
+productContainer.innerHTML = products.map(product => `
+
+<article class="product">
+
+<div class="photo">
+
+<img
+src="${product.image}"
+alt="${product.name}"
+loading="lazy">
+
+<span class="tag">${product.tag}</span>
+
+</div>
+
+<h3>${product.name}</h3>
+
+<p class="price">
+${money(product.price)}
+</p>
+
+<select
+id="size-${product.id}"
+aria-label="Select size for ${product.name}">
+
+<option value="">Select Size</option>
+
+${product.sizes.map(size => `
+<option value="${size}">${size}</option>
+`).join("")}
+
+</select>
+
+<button class="add"
+onclick="addToCart(${product.id})">
+
+ADD TO BAG +
+
+</button>
+
+</article>
+
+`).join("");
+
+/* ADD TO SHOPPING BAG */
+
+function addToCart(id){
+
+const size =
+document.getElementById("size-" + id).value;
+
+if(!size){
+
+showToast("Please select a size!");
+
+return;
+
+}
+
+cart.push({
+id:id,
+size:size
+});
+
+updateCart();
+
+showToast("Added to your bag ✓");
+
+}
+
+/* UPDATE BAG */
+
+function updateCart(){
+
+try{
+
+localStorage.setItem(
+"cnstCart",
+JSON.stringify(cart)
+);
+
+}catch(error){
+
+console.log("Storage unavailable");
+
+}
+
+document.getElementById("count").textContent =
+cart.length;
+
+const cartItems =
+document.getElementById("cartItems");
+
+let total = 0;
+
+cartItems.innerHTML = "";
+
+if(cart.length === 0){
+
+cartItems.innerHTML = `
+<div class="empty">
+Your shopping bag is empty.
+</div>
+`;
+
+}
+
+cart.forEach((item,index) => {
+
+const product = products.find(
+p => p.id === item.id
+);
+
+total += product.price;
+
+cartItems.innerHTML += `
+
+<div class="cart-item">
+
+<img
+src="${product.image}"
+alt="${product.name}">
+
+<div class="cart-details">
+
+<h4>${product.name}</h4>
+
+<p>Size: ${item.size}</p>
+
+<p>${money(product.price)}</p>
+
+<button
+class="remove"
+onclick="removeItem(${index})">
+
+Remove
+
+</button>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+document.getElementById("total").textContent =
+money(total);
+
+document.getElementById("checkoutButton").disabled =
+cart.length === 
+
+0;
+
+}
+
+/* REMOVE PRODUCT */
+
+function removeItem(index){
+
+cart.splice(index,1);
+
+updateCart();
+
+}
+
+/* OPEN SHOPPING BAG */
+
+function openCart(){
+
+document.getElementById("cart")
+.classList.add("open");
+
+document.getElementById("overlay")
+.classList.add("show");
+
+document.body.style.overflow = "hidden";
+
+}
+
+/* CLOSE SHOPPING BAG */
+
+function closeCart(){
+
+document.getElementById("cart")
+.classList.remove("open");
+
+document.getElementById("overlay")
+.classList.remove("show");
+
+document.body.style.overflow = "";
+
+}
+
+/* NOTIFICATION */
+
+let toastTimer;
+
+function showToast(message){
+
+const toast = document.getElementById("toast");
+
+toast.textContent = message;
+
+toast.classList.add("active");
+
+clearTimeout(toastTimer);
+
+toastTimer = setTimeout(() => {
+
+toast.classList.remove("active");
+
+},2200);
+
+}
+
+/* WHATSAPP CHECKOUT */
+
+function checkout(){
+
+if(cart.length === 0){
+
+showToast("Your bag is empty!");
+
+return;
+
+}
+
+if(!/^\d{7,15}$/.test(whatsappNumber)){
+
+alert("Please add your WhatsApp number in the website code first.");
+
+return;
+
+}
+
+let message = "Hello CNST! I would like to place an order.\n\n";
+
+let total = 0;
+
+cart.forEach((item,index) => {
+
+const product = products.find(
+p => p.id === item.id
+);
+
+message +=
+(index + 1) + ". " + product.name +
+"\nSize: " + item.size +
+"\nPrice: " + money(product.price) +
+"\n\n";
+
+total += product.price;
+
+});
+
+message += "Subtotal: " + money(total);
+
+message += "\n\nPlease confirm availability, delivery charges and payment details.";
+
+const url =
+"https://wa.me/" +
+whatsappNumber +
+"?text=" +
+encodeURIComponent(message);
+
+window.location.href = url;
+
+}
+
+/* WHATSAPP FOOTER LINK */
+
+const whatsappLink =
+document.getElementById("whatsappLink");
+
+if(/^\d{7,15}$/.test(whatsappNumber)){
+
+whatsappLink.href =
+"https://wa.me/" + whatsappNumber;
+
+}else{
+
+whatsappLink.addEventListener("click",function(event){
+
+event.preventDefault();
+
+alert("WhatsApp number has not been configured yet.");
+
+});
+
+}
+
+/* ESCAPE KEY CLOSES BAG */
+
+document.addEventListener("keydown",function(event){
+
+if(event.key === "Escape"){
+
+closeCart();
+
+}
+
+});
+
+/* AUTOMATIC COPYRIGHT YEAR */
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+/* LOAD SAVED SHOPPING BAG */
+
+updateCart();
+
+</script>
+
+</body>
+</html>
